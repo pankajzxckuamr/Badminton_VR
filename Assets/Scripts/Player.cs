@@ -34,7 +34,7 @@ public class Player : MonoBehaviour
         {
             Shuttle.transform.position = new Vector3(0,0,0);
             Shuttle.GetComponent<Rigidbody>().useGravity = false;
-            Shuttle.GetComponent<Rigidbody>().velocity = new Vector3(0, 0, 0);
+            Shuttle.GetComponent<Rigidbody>().linearVelocity = new Vector3(0, 0, 0);
             shuttleAudio.Play();
             controllerAB.SendHapticImpulse(1, 0.5f);
             Invoke("hit", 0.1f);
@@ -59,7 +59,7 @@ public class Player : MonoBehaviour
         Shuttle.GetComponent<Rigidbody>().useGravity = true;
         Shuttle.transform.position = new Vector3(racketCentre.transform.position.x, racketCentre.transform.position.y, racketCentre.transform.position.z);
         Shuttle.GetComponent<Rigidbody>().AddForce((dir * forceMag));
-        hitVelocity = Shuttle.GetComponent<Rigidbody>().velocity;
+        hitVelocity = Shuttle.GetComponent<Rigidbody>().linearVelocity;
         isHit = true;
     }
 
@@ -114,7 +114,7 @@ public class Player : MonoBehaviour
         } else if (isLanded) {
             Shuttle.transform.position = shuttlePos;
             Shuttle.GetComponent<Rigidbody>().useGravity = false;
-            Shuttle.GetComponent<Rigidbody>().velocity = new Vector3(0,0,0);
+            Shuttle.GetComponent<Rigidbody>().linearVelocity = new Vector3(0,0,0);
             isLanded = false;
             
         }

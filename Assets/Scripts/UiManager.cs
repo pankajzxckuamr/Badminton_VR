@@ -3,7 +3,7 @@ using TMPro;
 using UnityEngine.UI;
 using UnityEngine.InputSystem;
 using UnityEngine.XR.Interaction.Toolkit;
-
+// D:\SpiderVR\Original_working\d\Badminton_VR\Assets\Scripts\triggerToggle.cs
 public class UiManager : MonoBehaviour
 {
     [SerializeField] private InputActionReference buttonReference = null;
@@ -24,7 +24,7 @@ public class UiManager : MonoBehaviour
         triggerReference.action.started += goDown;
         gripReference.action.started += changeLevel;
     }
-
+// D:\SpiderVR\Original_working\e\Badminton_VR\Assets\Scripts\UiManager.cs
     private void Start()
     {
         UI.SetActive(false);

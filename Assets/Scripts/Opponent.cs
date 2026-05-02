@@ -204,7 +204,7 @@ public class Opponent : MonoBehaviour
         bool reached = cond1 && cond2;
         if (reached) ySpeed = ySpeed * 0.8f;
         shuttle.GetComponent<Rigidbody>().useGravity = false;
-        shuttle.GetComponent<Rigidbody>().velocity = new Vector3(0, 0, 0);
+        shuttle.GetComponent<Rigidbody>().linearVelocity = new Vector3(0, 0, 0);
 
 
         //calculate z
